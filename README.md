@@ -1,2 +1,4 @@
-# parceria-divulgacao-telegram-gratis-2027
-Troca de Divulgação Grátis no Telegram (Parceria Canais 300+) ou Disparo Express R$ 9,90 PIX Sem Bloqueio (@DivulgaTurboBRBot)
+# 🤝 Parceria & Troca de Divulgação Grátis no Telegram (ou Disparo R$ 9,90 PIX)
+
+- 🌐 **Solicitar Parceria ou Disparo Express:** https://jr-fernando.github.io/parceria-divulgacao-telegram-gratis-2027/
+- 🚀 **Ativar Direto no Bot:** https://paylume.fans/l/kit-divulga-gratis
